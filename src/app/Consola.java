@@ -11,16 +11,16 @@ public class Consola {
 		this.sc = keyboard;
 	}
 
-	private void cleanInput() {
+	private void limpiarPantalla() {
 		sc.nextLine();
 	}
 
-	public String readString() {
+	public String leerTexto() {
 		System.out.print("Introduce una cadena: ");
 		return sc.nextLine();
 	}
 
-	public int readInt() {
+	public int leerEntero() {
 		int value = 0;
 		boolean valid = false;
 
@@ -32,7 +32,7 @@ public class Consola {
 			} catch (InputMismatchException e) {
 				System.err.println("Error: no es un entero válido.");
 			} finally {
-				cleanInput();
+				limpiarPantalla();
 			}
 		} while (!valid);
 
